@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nrityaved The Art School, Patna — Dance, Music, Art & More | Admission Free</title>
+<meta name="description" content="Nrityaved The Art School, Jakariyapur Patna. Dance, painting, music, karate, skating, ladies gym and 11 activities under one roof. Admission free. Wedding choreography by certified choreographer Ved Sir. Call 8210698662.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#070d1f;--navy2:#0b1226;--gold:#ffb703;--orange:#ff7a1a;--cream:#fdf6e9;--muted:#a9b6d4;--line:rgba(255,255,255,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:#fff;line-height:1.65;overflow-x:clip}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.02}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+.kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:15.5px;padding:16px 30px;border-radius:999px;text-decoration:none;transition:.22s;border:1.5px solid transparent}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(255,183,3,.35)}
+.btn-wa{background:#1faa55;color:#fff}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-line{border-color:rgba(255,255,255,.45);color:#fff}
+header{position:sticky;top:0;z-index:60;background:rgba(7,13,31,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:15px;padding-bottom:15px}
+.logo{text-decoration:none;color:#fff;font-family:'Fraunces';font-weight:900;font-size:21px}
+.logo span{color:var(--gold);font-style:italic;font-weight:600}
+.logo small{display:block;font-family:'IBM Plex Mono';font-size:9.5px;letter-spacing:.26em;color:var(--muted);text-transform:uppercase;font-weight:600}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{text-decoration:none;color:#fff;font-weight:500;font-size:15px}
+.nav-links a:hover{color:var(--gold)}
+.nav .btn{padding:11px 24px}
+.menu-btn{display:none;background:none;border:1.5px solid var(--line);border-radius:999px;width:46px;height:46px;font-size:20px;cursor:pointer;color:#fff}
+/* STAGE HERO */
+.hero{position:relative;overflow:hidden;text-align:center}
+.curtain{position:absolute;top:0;bottom:0;width:64px;background:repeating-linear-gradient(90deg,#7a1408 0 12px,#a81f0c 12px 24px,#5c0f06 24px 36px);z-index:1}
+.curtain.l{left:0}.curtain.r{right:0}
+.spot{position:absolute;left:50%;top:-4vh;transform:translateX(-50%);width:0;height:0;border-left:30vw solid transparent;border-right:30vw solid transparent;border-top:64vh solid rgba(255,183,3,.16);pointer-events:none}
+.floor{position:absolute;left:50%;top:52vh;transform:translateX(-50%);width:56vw;max-width:640px;height:60px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,183,3,.45),transparent 70%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;padding:64px 84px 76px}
+.free-badge{display:inline-block;background:var(--orange);color:#fff;font-weight:900;padding:10px 22px;border-radius:999px;transform:rotate(-2deg);font-size:15px;letter-spacing:.04em}
+.dancer{font-size:clamp(84px,13vw,140px);line-height:1.15;filter:drop-shadow(0 22px 28px rgba(0,0,0,.65));animation:danceFloat 3.2s ease-in-out infinite}
+@keyframes danceFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.hero h1{font-weight:900;font-size:clamp(46px,8.4vw,104px)}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--gold)}
+.hero p.lead{margin:22px auto 0;font-size:17.5px;max-width:46ch;color:var(--muted)}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.hero-meta{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.hero-meta span{border:1px solid rgba(255,183,3,.45);background:rgba(255,183,3,.08);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;color:#ffe1a1}
+.sec{padding:88px 0;position:relative}
+.sec h2{font-weight:900;font-size:clamp(36px,5.6vw,68px);margin:14px 0 16px}
+.sec h2 em{font-style:italic;font-weight:600;color:var(--gold)}
+.sec .intro{font-size:17px;color:var(--muted);max-width:54ch}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}
+/* tracklist activities */
+.track{margin-top:44px;border-top:2px solid rgba(255,183,3,.5)}
+.row{display:flex;align-items:center;gap:18px;padding:20px 6px;border-bottom:1px solid var(--line);transition:.25s;text-decoration:none;color:#fff}
+.row:hover{background:rgba(255,183,3,.07);padding-left:16px}
+.no{font-family:'IBM Plex Mono';font-weight:600;color:var(--gold);font-size:15px;min-width:34px}
+.row b{font-family:'Fraunces';font-weight:700;font-size:clamp(19px,2.6vw,26px);flex:1}
+.row small{font-family:'IBM Plex Mono';font-size:11.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;text-align:right}
+.play{width:44px;height:44px;flex:none;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:15px}
+/* photo sections */
+.duo{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.duo.rev{grid-template-columns:.92fr 1.08fr}
+.ph{overflow:hidden;border-radius:20px}
+.ph img{width:100%;height:460px;object-fit:cover;display:block;transition:transform .8s ease}
+.ph:hover img{transform:scale(1.04)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.chips span{font-family:'IBM Plex Mono';font-size:11.5px;font-weight:600;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:#ffe1a1}
+.light{background:var(--cream);color:#1c2340}
+.light .intro{color:#454b63}
+.light h2 em{color:#e85d04}
+.light .kicker{color:#e85d04}
+.batch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.batch{background:#fff;border:1px solid #eadfc8;border-radius:18px;padding:28px}
+.batch .time{font-family:'Fraunces';font-weight:900;font-size:36px;color:#e85d04}
+.batch h3{font-weight:700;font-size:21px;margin:8px 0 8px}
+.batch p{color:#6b6455;font-size:14.5px}
+.ved-card{background:linear-gradient(150deg,#0b1226,#14213d);border:1px solid rgba(255,183,3,.4);border-radius:22px;padding:38px}
+.ved-card .big{font-family:'Fraunces';font-weight:900;font-size:clamp(30px,4.4vw,48px)}
+.ved-card .big em{font-style:italic;font-weight:600;color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:32px}
+.stat{padding:24px 14px 4px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font-family:'Fraunces';font-weight:900;font-size:clamp(28px,4vw,44px);display:block;color:var(--gold)}
+.stat span{font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+details{border-top:1px solid var(--line);padding:20px 4px}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{font-family:'Fraunces';font-weight:700;font-size:21px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:" +";color:var(--gold)}
+details p{color:var(--muted);font-size:15px;margin-top:10px;max-width:52ch}
+.contact-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:start}
+.c-rows{margin-top:34px;border-top:1px solid var(--line)}
+.c-row{display:flex;justify-content:space-between;gap:20px;padding:17px 4px;border-bottom:1px solid var(--line);font-size:15px}
+.c-row b{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.c-row span,.c-row a{text-align:right;color:#fff;text-decoration:none;font-weight:600}
+.form{background:var(--cream);color:#1c2340;border-radius:22px;padding:34px}
+.form h3{font-weight:900;font-size:30px}
+.form h3 em{font-style:italic;font-weight:600;color:#e85d04}
+.form p{color:#6b6455;font-size:14px;margin:10px 0 6px}
+.form label{display:block;font-family:'IBM Plex Mono';font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin:18px 0 7px;color:#454b63}
+.form input,.form select{width:100%;padding:14px 16px;border:1.5px solid #e3d5b8;border-radius:12px;font-family:inherit;font-size:16px;background:#fff;color:#1c2340}
+.form .btn{width:100%;justify-content:center;margin-top:26px}
+footer{background:#04081a;color:var(--muted);padding:64px 0 0;font-size:14.5px;border-top:1px solid var(--line)}
+.foot-big{font-family:'Fraunces';font-weight:900;font-size:clamp(40px,7vw,92px);line-height:.98;color:#fff}
+.foot-big em{font-style:italic;font-weight:600;color:var(--gold)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;padding:46px 0 38px}
+footer h4{color:#fff;font-family:'IBM Plex Mono';font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--gold)}
+.foot-bottom{border-top:1px solid var(--line);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
+.mobile-bar{display:none}
+@media(max-width:960px){.batch-grid{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .wrap{padding-left:20px;padding-right:20px}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:20px;gap:18px;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .nav .btn{display:none}
+  .curtain{width:30px}
+  .hero-inner{padding:48px 40px 64px}
+  .hero-ctas{flex-wrap:nowrap;gap:9px}
+  .hero-ctas .btn{flex:1 1 0;justify-content:center;padding:15px 8px;font-size:13.5px;white-space:nowrap}
+  .sec{padding:64px 0}
+  .duo,.duo.rev,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .ph img{height:300px}
+  .batch-grid{grid-template-columns:1fr}
+  .row small{display:none}
+  .form{padding:26px 22px}
+  body{padding-bottom:72px}
+  .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(7,13,31,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mobile-bar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:13.5px;padding:13px 4px;border-radius:999px;white-space:nowrap}
+  .mb-call{border:1.5px solid var(--line);color:#fff}
+  .mb-wa{background:#1faa55;color:#fff}
+  .mb-join{background:var(--gold);color:var(--navy)}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+  <a class="logo" href="#">Nrityaved <span>The Art School</span><small>Jakariyapur · Patna</small></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#activities">Activities</a>
+    <a href="#batches">Batches</a>
+    <a href="#wedding">Wedding</a>
+    <a href="#vedsir">Ved Sir</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-gold" href="#contact">Admission Free</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+</div></header>
+
+<!-- STAGE HERO -->
+<section class="hero">
+  <div class="curtain l" aria-hidden="true"></div>
+  <div class="curtain r" aria-hidden="true"></div>
+  <div class="spot" aria-hidden="true"></div>
+  <div class="floor" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <span class="free-badge">★ ADMISSION FREE ★</span>
+    <div class="dancer" aria-hidden="true">💃</div>
+    <h1>The stage is<br><em>waiting.</em></h1>
+    <p class="lead">Dance, painting, music, karate, skating — 11 activities under one roof in Jakariyapur, Patna. Learn. Perform. Grow. Shine.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-wa" href="https://wa.me/918210698662?text=Hello%20Nrityaved%20The%20Art%20School%2C%20I%20want%20free%20admission%20details." target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      <a class="btn btn-line" href="#activities">See Activities ↓</a>
+    </div>
+    <div class="hero-meta">
+      <span>11 Activities</span><span>Kids · Teens · Ladies</span><span>Wedding Choreography</span>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES TRACKLIST -->
+<section class="sec" id="activities"><div class="wrap">
+  <span class="kicker">01 — Activities</span>
+  <h2>Pick your <em>track.</em></h2>
+  <p class="intro">One roof, eleven ways to shine. Tap any track to ask about it on WhatsApp.</p>
+  <div class="track" id="trackList"></div>
+</div></section>
+
+<!-- KIDS -->
+<section class="sec" style="padding-top:20px"><div class="wrap duo">
+  <div class="ph reveal"><img src="img/kids-class.jpg" alt="Kids dance class at Nrityaved The Art School"></div>
+  <div class="reveal d1">
+    <span class="kicker">02 — Kids &amp; Juniors</span>
+    <h2>Every child<br>is a <em>star.</em></h2>
+    <p class="intro">Our kids and junior students perform with confidence — expressions, rhythm and stage presence, taught step by step. Every dance is a new story.</p>
+    <div class="chips"><span>Bollywood</span><span>Kathak</span><span>Hip-Hop</span><span>Stage Performances</span></div>
+    <a class="btn btn-gold" style="margin-top:28px" href="https://wa.me/918210698662?text=Hello%2C%20I%20want%20admission%20for%20my%20child%20at%20Nrityaved%20The%20Art%20School." target="_blank" rel="noopener">Admit My Child — Free</a>
+  </div>
+</div></section>
+
+<!-- BATCHES -->
+<section class="sec light" id="batches"><div class="wrap">
+  <span class="kicker">03 — Batches</span>
+  <h2>Time to <em>focus on yourself.</em></h2>
+  <p class="intro">Ladies gym &amp; fitness batches run every day. Stay fit, stay strong, stay healthy.</p>
+  <div class="batch-grid">
+    <div class="batch reveal"><div class="time">9:00 AM</div><h3>Ladies Morning Batch</h3><p>Gym &amp; fitness to start the day active, healthy and confident.</p></div>
+    <div class="batch reveal d1"><div class="time">3:00 PM</div><h3>Ladies Afternoon Batch</h3><p>The same energy, after the day's work. Believe in yourself, challenge yourself.</p></div>
+    <div class="batch reveal d2"><div class="time">Daily</div><h3>Kids, Teens &amp; Adults</h3><p>Dance, art, music and martial arts batches through the day — ask for your slot on WhatsApp.</p></div>
+  </div>
+</div></section>
+
+<!-- WEDDING -->
+<section class="sec" id="wedding"><div class="wrap duo rev">
+  <div class="reveal">
+    <span class="kicker">04 — Wedding Choreography</span>
+    <h2>Your sangeet,<br><em>choreographed.</em></h2>
+    <p class="intro">Certified Sangeet &amp; Wedding Choreographer. Couple entry, sangeet performances, family acts and pro training — advance slots for the 2027 wedding season are open.</p>
+    <div class="chips"><span>Couple Entry</span><span>Sangeet</span><span>Family Acts</span><span>Certified Choreographer</span></div>
+    <a class="btn btn-gold" style="margin-top:28px" href="https://wa.me/918210698662?text=Hello%2C%20I%20want%20wedding%2Fsangeet%20choreography%20details%20and%20an%20advance%20slot." target="_blank" rel="noopener">Book Your Slot</a>
+  </div>
+  <div class="ph reveal d1"><img src="img/wedding.jpg" alt="Wedding sangeet choreography rehearsal"></div>
+</div></section>
+
+<!-- VED SIR + CREW -->
+<section class="sec" id="vedsir" style="padding-top:20px"><div class="wrap">
+  <span class="kicker">05 — Director &amp; Crew</span>
+  <h2>Learn from a<br><em>performer.</em></h2>
+  <div class="duo" style="margin-top:40px">
+    <div class="ved-card reveal">
+      <div class="big">Ved Mehta<br><em>“Ved Sir”</em></div>
+      <p style="color:var(--muted);margin-top:16px">Director of Nrityaved The Art School and founder of The Strugglers Crew. A popping and hand-style specialist who teaches what he performs — on stage, in battles, in front of a crowd.</p>
+      <div class="stats">
+        <div class="stat"><b>9.7k+</b><span>Followers</span></div>
+        <div class="stat"><b>11</b><span>Activities</span></div>
+        <div class="stat"><b>2</b><span>Branches</span></div>
+      </div>
+    </div>
+    <div class="ph reveal d1"><img src="img/crew.jpg" alt="Hip-hop crew performing on stage"></div>
+  </div>
+  <p class="intro" style="margin-top:36px">Serious about dance? The Strugglers Crew holds open auditions — professional training in hip-hop, popping and breaking, stage shows, battles, music videos and paid events. Learn. Grow. Perform. Earn.</p>
+  <a class="btn btn-line" style="margin-top:24px" href="https://wa.me/918210698662?text=Hello%2C%20I%20want%20details%20about%20The%20Strugglers%20Crew%20auditions." target="_blank" rel="noopener">Crew Audition Enquiry</a>
+</div></section>
+
+<!-- FAQ -->
+<section class="sec" style="padding-top:20px"><div class="wrap">
+  <span class="kicker">06 — Questions</span>
+  <h2>Asked <em>often</em></h2>
+  <div style="margin-top:34px">
+    <details><summary>Is admission really free?</summary><p>Yes — admission is currently free at Nrityaved The Art School. Seats are limited, so message on WhatsApp to confirm your slot and monthly fee for your chosen activity.</p></details>
+    <details><summary>What ages can join?</summary><p>Kids, juniors, teens and adults — there are batches for every age, including dedicated ladies gym &amp; fitness batches at 9 AM and 3 PM.</p></details>
+    <details><summary>Where is the school?</summary><p>Krishna Niketan Girls School, Bajrangi Chowk, Vrindavan Colony, near Kanhaiya Dairy and Trisha Super Market, 2nd Floor, Jakariyapur, Patna.</p></details>
+    <details><summary>Do you choreograph weddings?</summary><p>Yes — certified sangeet &amp; wedding choreography: couple entry, sangeet, family acts and pro training. Advance slots for the 2027 season are open.</p></details>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact" style="padding-top:20px"><div class="wrap contact-grid">
+  <div class="reveal">
+    <span class="kicker">07 — Admission</span>
+    <h2>Take the<br><em>stage.</em></h2>
+    <p class="intro">Fill the form — your enquiry opens ready in WhatsApp. Admission is free, seats are limited.</p>
+    <div class="c-rows">
+      <div class="c-row"><b>Call / WhatsApp</b><a href="tel:+918210698662">+91 82106 98662</a></div>
+      <div class="c-row"><b>Address</b><span>Bajrangi Chowk, Vrindavan Colony, Jakariyapur, Patna</span></div>
+      <div class="c-row"><b>Instagram</b><a href="https://www.instagram.com/nrityaveddancestudio" target="_blank" rel="noopener">@nrityaveddancestudio</a></div>
+      <div class="c-row"><b>Director</b><span>Ved Mehta (Ved Sir)</span></div>
+    </div>
+  </div>
+  <form class="form reveal d1" id="admissionForm">
+    <h3>Free admission, <em>booked.</em></h3>
+    <p>Tell us who is joining and what they want to learn.</p>
+    <label>Student name</label>
+    <input id="fName" type="text" placeholder="e.g. Aarav Kumar" required>
+    <label>Age</label>
+    <input id="fAge" type="text" placeholder="e.g. 9">
+    <label>Activity</label>
+    <select id="fAct"></select>
+    <label>Who is enquiring?</label>
+    <select id="fWho"><option>Parent</option><option>Student</option><option>Ladies batch</option><option>Wedding choreography</option></select>
+    <button class="btn btn-wa" type="submit">💬 Send on WhatsApp</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot-big">The stage is <em>waiting.</em></div>
+  <div class="foot-grid">
+    <div>
+      <h4>Nrityaved The Art School</h4>
+      <p>Learn. Perform. Grow. Shine. Eleven activities under one roof in Jakariyapur, Patna — by Ved Sir.</p>
+    </div>
+    <div><h4>Explore</h4><ul>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#batches">Batches</a></li>
+      <li><a href="#wedding">Wedding Choreography</a></li>
+      <li><a href="#vedsir">Ved Sir &amp; Crew</a></li>
+    </ul></div>
+    <div><h4>Activities</h4><ul>
+      <li>Dance · Kathak · Hip-Hop</li>
+      <li>Painting · Music · Guitar</li>
+      <li>Karate · Yoga · Zumba</li>
+      <li>Gymnastics · Skating</li>
+    </ul></div>
+    <div><h4>Contact</h4><ul>
+      <li>Bajrangi Chowk, Jakariyapur, Patna</li>
+      <li><a href="tel:+918210698662">+91 82106 98662</a></li>
+      <li><a href="https://www.instagram.com/nrityaveddancestudio" target="_blank" rel="noopener">@nrityaveddancestudio</a></li>
+    </ul></div>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="year"></span> Nrityaved The Art School</span>
+    <span>Concept demo website — prepared by Rohan Nanda</span>
+  </div>
+</div></footer>
+
+<div class="mobile-bar">
+  <a class="mb-call" href="tel:+918210698662">📞 Call</a>
+  <a class="mb-wa" href="https://wa.me/918210698662?text=Hello%20Nrityaved%20The%20Art%20School%2C%20I%20want%20free%20admission%20details." target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="mb-join" href="#contact">Join Free</a>
+</div>
+
+<script>
+var menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',function(){navLinks.classList.toggle('open')});
+navLinks.addEventListener('click',function(){navLinks.classList.remove('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var acts=[
+ ['Dance — Bollywood, Hip-Hop, Kathak','Kids + Teens'],
+ ['Painting & Fine Arts','All Ages'],
+ ['Music, Guitar & Instruments','All Ages'],
+ ['Singing','All Ages'],
+ ['Karate & Martial Arts','Kids + Teens'],
+ ['Acting & Modeling','Teens + Adults'],
+ ['Gym & Fitness','Ladies 9 AM · 3 PM'],
+ ['Zumba Dance & Fitness','Ladies + Adults'],
+ ['Yoga','All Ages'],
+ ['Gymnastics','Kids + Teens'],
+ ['Skating & Speed Skating','Kids + Teens']
+];
+var track=document.getElementById('trackList'),sel=document.getElementById('fAct');
+acts.forEach(function(a,i){
+  var msg=encodeURIComponent('Hello Nrityaved The Art School, I want details about '+a[0]+' admission.');
+  var row=document.createElement('a');
+  row.className='row reveal';row.href='https://wa.me/918210698662?text='+msg;row.target='_blank';row.rel='noopener';
+  row.innerHTML='<span class="no">'+String(i+1).padStart(2,'0')+'</span><b>'+a[0]+'</b><small>'+a[1]+'</small><span class="play">▶</span>';
+  track.appendChild(row);io.observe(row);
+  var opt=document.createElement('option');opt.textContent=a[0];sel.appendChild(opt);
+});
+document.getElementById('admissionForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var msg='Hello Nrityaved The Art School, I want free admission.\n'
+    +'Student: '+document.getElementById('fName').value+'\n'
+    +'Age: '+(document.getElementById('fAge').value||'-')+'\n'
+    +'Activity: '+document.getElementById('fAct').value+'\n'
+    +'Enquiry by: '+document.getElementById('fWho').value;
+  window.open('https://wa.me/918210698662?text='+encodeURIComponent(msg),'_blank');
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
